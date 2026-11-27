@@ -3,8 +3,7 @@
 An interactive Power BI dashboard analyzing **3,898 unique e-commerce customers** using **RFM (Recency, Frequency, Monetary)** modeling and custom **DAX** measures to evaluate customer behavior and guide targeted retention strategies.
 
 ## Dashboard Preview
-![RFM Customer Segmentation Dashboard](images/dashboard_overview.png)
-*(Add your dashboard screenshot under `images/dashboard_overview.png` so recruiters see it immediately.)*
+![RFM Customer Segmentation Dashboard](Screenshot%202026-11-27%20140136.png) 
 
 ## Key Customer Segments
 - **Champions:** High-frequency, recent, high-value buyers driving core revenue.
